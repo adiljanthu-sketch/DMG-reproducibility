@@ -1,0 +1,7 @@
+reference_sample	earlier_sample	location	shared_cells	three_state_cells	sample	reprofiled_cells	median_pearson	min_pearson	renamed
+MUV5	MUV5	pontine	705	596	MUV5	596	0.9724512	0.9163234	False
+BT836	BCH836	pontine	525	418	BT836	418	0.9494661	0.8761921	True
+BT869	BCH869	pontine	492	350	BT869	350	0.95029217	0.8942647	True
+BT1126	BCH1126	pontine	298	219	BT1126	219	0.9724648	0.9305592	True
+MUV10	MUV10	thalamic	283	196	MUV10	196	0.9709944	0.84353817	False
+MUV1	MUV1	thalamic	146	127	MUV1	127	0.96897566	0.91877556	False

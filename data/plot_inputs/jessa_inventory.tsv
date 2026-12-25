@@ -1,0 +1,38 @@
+accession	sample	group	location	subtype	histone	assay	source	included
+GSM6432703	BT2016062	BT2016062	PF	PFA-EZHIP-PF	WT	10X Single Cell 3'	Vladoiu et al, Nature, 2019	False
+GSM6432704	BT2018022	BT2018022	PF	PFA-EZHIP-PF	WT	10X Single Cell 3'	Vladoiu et al, Nature, 2019	False
+GSM6432705	P-1190_S-1197	P-1190	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34V	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432706	P-1569_S-1569	P-1569	Cortex	HGG-H3.3K27M-Cortex	H3F3A K27M	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432707	P-1713_S-1713	P-1713	Pons	HGG-H3.1/2K27M-Pons	HIST1H3B-K27M	10X Single Nuclei 3'	This study	True
+GSM6432708	P-1741_S-2756	P-1741	Pons	HGG-H3.1/2K27M-Pons	HIST1H3B-K27M	10X Single Nuclei 3'	This study	True
+GSM6432709	P-1764_S-1766	P-1764	Pons	HGG-H3.3K27M-Pons	H3F3A K27M	10X Single Nuclei 3'	This study	True
+GSM6432710	P-1775_S-1775	P-1775	Pons	HGG-H3.3K27M-Pons	H3F3A K27M	10X Single Nuclei 3'	This study	True
+GSM6432711	P-1969_S-3584	P-1969	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34R	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432712	P-2077_S-2077	P-2077	PF	PFA-H3.1K27M-PF	HIST1H3B-K27M, Hist1H3B_S28T	10X Single Nuclei 3'	This study	False
+GSM6432713	P-2687_S-2688	P-2687	Pons	HGG-H3.1/2K27M-Pons	HIST2H3C K27M	10X Single Nuclei 3'	This study	True
+GSM6432714	P-3198_S-3199	P-3198	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34R	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432715	P-3200_S-3254	P-3200	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34V	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432716	P-3200_S-3867	P-3200	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34V	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432717	P-3387_S-3411	P-3387	Cortex	HGG-H3WT-Cortex	WT	10X Single Nuclei 3'	This study	False
+GSM6432718	P-3407_S-3447	P-3407	Pons	HGG-H3.3K27M-Pons	H3F3A K27M	10X Single Nuclei 3'	This study	True
+GSM6432719	P-4198_S-4459	P-4198	Pons	HGG-H3.3K27M-Pons	H3F3A K27M	10X Single Nuclei 3'	This study	True
+GSM6432720	P-4504_S-4916	P-4504	Thal.	HGG-H3.3K27M-Thal.	H3F3A K27M	10X Single Nuclei 3'	This study	True
+GSM6432721	P-5099_S-6218	P-5099	Cortex	HGG-H3WT-Cortex	WT	10X Single Nuclei 3'	This study	False
+GSM6432722	P-5613_S-7162	P-5613	Cortex	HGG-H3WT-Cortex	WT	10X Single Nuclei 3'	This study	False
+GSM6432723	P-6117_S-8370	P-6117	Thal.	HGG-H3.3K27M-Thal.	H3F3A K27M	10X Single Cell 3'	This study	True
+GSM6432724	P-6166_S-8321	P-6166	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34R	10X Single Cell 3'	Chen et al, Cell, 2020	False
+GSM6432725	P-6240_S-8628	P-6240	Cortex	HGG-H3WT-Cortex	WT	10X Single Cell 3'	This study	False
+GSM6432726	P-6251_S-8496	P-6251	Pons	HGG-H3.1/2K27M-Pons	HIST1H3B-K27M	10X Single Nuclei 3'	This study	True
+GSM6432727	P-6253_S-8498	P-6253	Pons	HGG-H3.1/2K27M-Pons	HIST1H3B-K27M	10X Single Nuclei 3'	This study	True
+GSM6432728	P-6254_S-8499	P-6254	Pons	HGG-H3.1/2K27M-Pons	HIST1H3B-K27M	10X Single Nuclei 3'	This study	True
+GSM6432729	P-6255_S-8500	P-6255	Pons	HGG-H3.1/2K27M-Pons	HIST1H3B-K27M	10X Single Nuclei 3'	This study	True
+GSM6432730	P-6292_S-8579	P-6292	PF	PFA-EZHIP-PF	WT	10X Single Cell 3'	This study	False
+GSM6432731	P-6308_S-8632	P-6308	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34R	10X Single Cell 3'	Chen et al, Cell, 2020	False
+GSM6432732	P-6328_S-8672	P-6328	Thal.	HGG-H3.3K27M-Thal.	H3F3A K27M	10X Single Nuclei 3'	This study	True
+GSM6432733	P-6329_S-8673	P-6329	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34R	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432734	P-6331_S-8904	P-6331	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34R	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432735	P-6337_S-8821	P-6337	Pons	HGG-H3.3K27M-Pons	H3F3A-K27M	10X Single Cell 3'	This study	True
+GSM6432736	P-6388_S-8770	P-6388	Cortex	HGG-H3.3G34R/V-Cortex	H3F3A G34R	10X Single Nuclei 3'	Chen et al, Cell, 2020	False
+GSM6432737	P-6431_S-8842	P-6431	PF	PFA-EZHIP-PF	WT	10X Single Cell 3'	This study	False
+GSM6432738	P-6519_S-9084	P-6519	Pons	HGG-H3.3K27M-Pons	H3F3A K27M	10X Single Cell 3'	This study	True
+GSM6432739	P-6640_S-9581	P-6640	Thal.	HGG-H3.3K27M-Thal.	H3F3A K27M	10X Single Cell 3'	This study	True

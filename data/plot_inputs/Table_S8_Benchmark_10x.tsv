@@ -1,0 +1,6 @@
+method	groups	cells	group_weighted_macro_f1	ci_lower_95	ci_upper_95	cell_pooled_macro_f1	recall_AC	recall_OC	recall_OPC	opc_to_oc_pct	oc_to_opc_pct	ac_to_opc_pct	oc_to_ac_pct	ac_to_oc_pct
+Primary L2-LR (60-gene locked panel)	17	41927	0.6243	0.5664	0.6722	0.6676	0.6747	0.9371	0.6251	31.64	1.82	30.18	0.25	4.03
+CellTypist (705 genes)	17	41927	0.6809	0.6232	0.7259	0.7208	0.702	0.9173	0.7271	23.87	2.86	26.3	0.22	5.44
+Spearman centroid (2,000 HVGs)	17	41927	0.7313	0.6656	0.7788	0.7538	0.8928	0.9578	0.702	20.93	1.27	15.15	1.01	1.25
+Scanpy ingest (2,000 HVGs)	17	41927	0.755	0.6892	0.8127	0.7596	0.6074	0.5313	0.9507	0.19	42.2	40.4	0.28	0.02
+Harmony-kNN (2,000 HVGs)	17	41927	0.7632	0.697	0.8036	0.779	0.7237	0.7949	0.8233	3.24	16.44	30.1	2.74	0.12

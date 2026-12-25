@@ -1,0 +1,17 @@
+name: dmg-py312
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn>=1.6
+  - statsmodels
+  - anndata
+  - scanpy
+  - harmonypy
+  - openpyxl
+  - pip
+  - pip:
+      - celltypist

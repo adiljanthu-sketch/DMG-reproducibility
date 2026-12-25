@@ -1,0 +1,7 @@
+method	groups	cells	unharmonized_macro_f1	unharmonized_ci_lower	unharmonized_ci_upper	harmonized_macro_f1	harmonized_ci_lower	harmonized_ci_upper	paired_delta_f1	paired_delta_ci_lower	paired_delta_ci_upper	harmonized_recall_AC	harmonized_recall_OC	harmonized_recall_OPC
+Primary L2-LR (60-gene, mixed log)	8	780	0.4453	0.2538	0.6012	0.6648	0.492	0.764	0.2195	-0.026	0.4474	0.3541	1.0	0.8701
+Primary L2-LR (60-gene, naive CP10K)	8	780	0.4058	0.2643	0.5457	0.6617	0.4744	0.776	0.2559	0.153	0.3171	0.3394	1.0	0.869
+CellTypist (710 genes)	8	780	0.5932	0.3907	0.77	0.6221	0.3843	0.8105	0.0289	-0.0323	0.1368	0.3412	0.4136	0.9645
+Scanpy ingest (2,000 HVGs)	8	780	0.5879	0.3405	0.813	0.6096	0.3501	0.8359	0.0216	0.0042	0.0346	0.2993	0.3752	0.9851
+Harmony-kNN (2,000 HVGs)	8	780	0.6244	0.3384	0.8502	0.6304	0.3664	0.8624	0.006	-0.152	0.0727	0.3756	0.3752	0.963
+Spearman centroid (2,000 HVGs)	8	780	0.5623	0.3175	0.7643	0.5623	0.3175	0.7643	0.0	0.0	0.0	0.2148	0.3752	0.9791
